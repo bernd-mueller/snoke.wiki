@@ -2,6 +2,8 @@ Welcome to the snoke wiki!
 
 This project comprises various implementations using different frameworks such as UIMA or deeplearning4j.
 
+The API documentation, i.e. javadoc, is available on https://bernd-mueller.github.io/snoke/javadoc/
+
 
 ## UIMA
 The UIMA implementations for readers, analysis engines, and writers for ZB MED infrastructure within the UIMA framework. UIMA is the Apache Unstructured Information Management Architecture. More information on UIMA can be found here https://uima.apache.org/:
