@@ -1,6 +1,6 @@
 Welcome to the snoke wiki!
 
-This project comprises various implementations using different frameworks like UIMA or deeplearning4j.
+This project comprises various implementations using different frameworks such as UIMA or deeplearning4j.
 
 
 ## UIMA
