@@ -11,5 +11,7 @@ Git
 Maven
 
 The project can be checked-out using the command
-`git clone https://github.com/bernd-mueller/snoke.git`
+
+  `git clone https://github.com/bernd-mueller/snoke.git`
+
 The project dependencies are resolved using Apache Maven as dependency management tool. So you should also install Maven. The download link to Maven is https://maven.apache.org/download.cgi.
